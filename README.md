@@ -41,6 +41,9 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Customizing my Xteink X4 Pro: CrossPoint firmware and wallpapers](https://rogerstringer.com/blog/customizing-my-xteink-firmware-and-wallpaper)
+- [How I track signups, logins and errors with Get Butters](https://rogerstringer.com/blog/track-talk-to-my-sites-with-get-butters)
+- [How to add an AI chat widget to your EmDash site](https://rogerstringer.com/blog/add-ai-chat-widget-to-emdash-site)
 - [Self-Hosting Convex on Fly.io](https://rogerstringer.com/blog/self-hosting-convex-on-fly)
 - [Running Hermes Agent and Its WebUI on One Fly.io Machine](https://rogerstringer.com/blog/hermes-agent-webui-on-fly)
 - [Muse Gadgets: Open source hardware for your Muse](https://rogerstringer.com/bookmarks/muse-gadgets-open-source-hardware-for-your-muse)
@@ -50,9 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [Performance-Optimized Video Embeds with Zero JavaScript](https://rogerstringer.com/bookmarks/performance-optimized-video-embeds-with-zero-javascript)
 - [Migrating this site to EmDash](https://rogerstringer.com/blog/migrating-this-site-emdash)
 - [Mastering EmDash: Setup, Migration, Hosting, and Databases for the Astro-Native CMS](https://rogerstringer.com/guides/mastering-emdash)
-- [Get Butters: A Quick Events Dashboard](https://rogerstringer.com/blog/getbutters)
-- [The Agentic OS in Practice: Running Multiple Agents Without Losing Control](https://rogerstringer.com/blog/agentic-os-in-practice)
-- [Your AI Agent Needs a Definition of Done](https://rogerstringer.com/blog/agent-definition-of-done)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
