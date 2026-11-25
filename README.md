@@ -41,6 +41,7 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Serving Markdown to AI agents from an EmDash site](https://rogerstringer.com/blog/serve-markdown-to-ai-agents-emdash)
 - [Building a link-in-bio and short-link site with EmDash and Astro](https://rogerstringer.com/blog/build-short-link-site-emdash-astro)
 - [Customizing my Xteink X4 Pro: CrossPoint firmware and wallpapers](https://rogerstringer.com/blog/customizing-my-xteink-firmware-and-wallpaper)
 - [How I track signups, logins and errors with Get Butters](https://rogerstringer.com/blog/track-talk-to-my-sites-with-get-butters)
@@ -52,7 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [CleanYourTV](https://rogerstringer.com/bookmarks/cleanyourtv)
 - [Talk To My Sites: Let Your Website Answer Its Own Questions](https://rogerstringer.com/blog/talktomysites)
 - [Performance-Optimized Video Embeds with Zero JavaScript](https://rogerstringer.com/bookmarks/performance-optimized-video-embeds-with-zero-javascript)
-- [Migrating this site to EmDash](https://rogerstringer.com/blog/migrating-this-site-emdash)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
