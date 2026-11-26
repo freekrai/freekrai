@@ -41,6 +41,10 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Using Void with Astro: a typed D1 database in an Astro app on Cloudflare](https://rogerstringer.com/blog/void-astro-typed-d1-database)
+- [Code tabs, steps and accordions as EmDash blocks](https://rogerstringer.com/blog/emdash-code-tabs-steps-accordion-blocks)
+- [Short-link click tracking from a Cloudflare Worker with Get Butters](https://rogerstringer.com/blog/short-link-click-tracking-cloudflare-worker)
+- [Edge caching an EmDash site: route rules, cache tags and purge on publish](https://rogerstringer.com/blog/emdash-edge-caching-route-rules-cache-tags)
 - [Serving Markdown to AI agents from an EmDash site](https://rogerstringer.com/blog/serve-markdown-to-ai-agents-emdash)
 - [Building a link-in-bio and short-link site with EmDash and Astro](https://rogerstringer.com/blog/build-short-link-site-emdash-astro)
 - [Customizing my Xteink X4 Pro: CrossPoint firmware and wallpapers](https://rogerstringer.com/blog/customizing-my-xteink-firmware-and-wallpaper)
@@ -49,10 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [Self-Hosting Convex on Fly.io](https://rogerstringer.com/blog/self-hosting-convex-on-fly)
 - [Running Hermes Agent and Its WebUI on One Fly.io Machine](https://rogerstringer.com/blog/hermes-agent-webui-on-fly)
 - [Muse Gadgets: Open source hardware for your Muse](https://rogerstringer.com/bookmarks/muse-gadgets-open-source-hardware-for-your-muse)
-- [Mastering Cloudflare: Workers, D1, R2, Durable Objects, Workflows, and AI on One Platform](https://rogerstringer.com/guides/mastering-cloudflare)
-- [CleanYourTV](https://rogerstringer.com/bookmarks/cleanyourtv)
-- [Talk To My Sites: Let Your Website Answer Its Own Questions](https://rogerstringer.com/blog/talktomysites)
-- [Performance-Optimized Video Embeds with Zero JavaScript](https://rogerstringer.com/bookmarks/performance-optimized-video-embeds-with-zero-javascript)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
