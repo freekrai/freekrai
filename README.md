@@ -41,6 +41,7 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Mastering Void: Full-Stack Apps on Cloudflare Workers](https://rogerstringer.com/guides/mastering-void)
 - [Tool Design for Agents: A Field Guide](https://rogerstringer.com/guides/tool-design-for-agents)
 - [Mastering PocketBase](https://rogerstringer.com/guides/mastering-pocketbase)
 - [Using Void with Astro: a typed D1 database in an Astro app on Cloudflare](https://rogerstringer.com/blog/void-astro-typed-d1-database)
@@ -52,7 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [Customizing my Xteink X4 Pro: CrossPoint firmware and wallpapers](https://rogerstringer.com/blog/customizing-my-xteink-firmware-and-wallpaper)
 - [How I track signups, logins and errors with Get Butters](https://rogerstringer.com/blog/track-talk-to-my-sites-with-get-butters)
 - [How to add an AI chat widget to your EmDash site](https://rogerstringer.com/blog/add-ai-chat-widget-to-emdash-site)
-- [Self-Hosting Convex on Fly.io](https://rogerstringer.com/blog/self-hosting-convex-on-fly)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
