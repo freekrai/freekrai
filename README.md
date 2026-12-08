@@ -41,6 +41,7 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Error tracking for an Astro site with Get Butters, without Sentry](https://rogerstringer.com/blog/astro-error-tracking-get-butters)
 - [Mastering Void: Full-Stack Apps on Cloudflare Workers](https://rogerstringer.com/guides/mastering-void)
 - [Tool Design for Agents: A Field Guide](https://rogerstringer.com/guides/tool-design-for-agents)
 - [Mastering PocketBase](https://rogerstringer.com/guides/mastering-pocketbase)
@@ -52,7 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [Building a link-in-bio and short-link site with EmDash and Astro](https://rogerstringer.com/blog/build-short-link-site-emdash-astro)
 - [Customizing my Xteink X4 Pro: CrossPoint firmware and wallpapers](https://rogerstringer.com/blog/customizing-my-xteink-firmware-and-wallpaper)
 - [How I track signups, logins and errors with Get Butters](https://rogerstringer.com/blog/track-talk-to-my-sites-with-get-butters)
-- [How to add an AI chat widget to your EmDash site](https://rogerstringer.com/blog/add-ai-chat-widget-to-emdash-site)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
