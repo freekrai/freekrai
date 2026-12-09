@@ -41,6 +41,9 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Your llms.txt is already your chatbot&#39;s index](https://rogerstringer.com/blog/llms-txt-chatbot-index)
+- [Ask your event feed what broke last night: the Butters MCP server in Claude Code](https://rogerstringer.com/blog/butters-mcp-server-claude-code)
+- [Astro site search with AI: keep Pagefind, add an Ask box](https://rogerstringer.com/blog/astro-site-search-ai)
 - [Error tracking for an Astro site with Get Butters, without Sentry](https://rogerstringer.com/blog/astro-error-tracking-get-butters)
 - [Mastering Void: Full-Stack Apps on Cloudflare Workers](https://rogerstringer.com/guides/mastering-void)
 - [Tool Design for Agents: A Field Guide](https://rogerstringer.com/guides/tool-design-for-agents)
@@ -50,9 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [Short-link click tracking from a Cloudflare Worker with Get Butters](https://rogerstringer.com/blog/short-link-click-tracking-cloudflare-worker)
 - [Edge caching an EmDash site: route rules, cache tags and purge on publish](https://rogerstringer.com/blog/emdash-edge-caching-route-rules-cache-tags)
 - [Serving Markdown to AI agents from an EmDash site](https://rogerstringer.com/blog/serve-markdown-to-ai-agents-emdash)
-- [Building a link-in-bio and short-link site with EmDash and Astro](https://rogerstringer.com/blog/build-short-link-site-emdash-astro)
-- [Customizing my Xteink X4 Pro: CrossPoint firmware and wallpapers](https://rogerstringer.com/blog/customizing-my-xteink-firmware-and-wallpaper)
-- [How I track signups, logins and errors with Get Butters](https://rogerstringer.com/blog/track-talk-to-my-sites-with-get-butters)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
