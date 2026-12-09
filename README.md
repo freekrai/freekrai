@@ -41,6 +41,10 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [A/B testing my end-of-article call to action with Get Butters](https://rogerstringer.com/blog/ab-test-call-to-action-astro-get-butters)
+- [Turning 90 days of unanswered visitor questions into a content calendar](https://rogerstringer.com/blog/unanswered-questions-content-calendar)
+- [A dead man&#39;s switch for Cloudflare cron jobs with Get Butters alerts](https://rogerstringer.com/blog/cloudflare-cron-dead-mans-switch-get-butters)
+- [Deploy notifications from Cloudflare Workers Builds to your phone](https://rogerstringer.com/blog/cloudflare-workers-builds-deploy-notifications)
 - [Your llms.txt is already your chatbot&#39;s index](https://rogerstringer.com/blog/llms-txt-chatbot-index)
 - [Ask your event feed what broke last night: the Butters MCP server in Claude Code](https://rogerstringer.com/blog/butters-mcp-server-claude-code)
 - [Astro site search with AI: keep Pagefind, add an Ask box](https://rogerstringer.com/blog/astro-site-search-ai)
@@ -49,10 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [Tool Design for Agents: A Field Guide](https://rogerstringer.com/guides/tool-design-for-agents)
 - [Mastering PocketBase](https://rogerstringer.com/guides/mastering-pocketbase)
 - [Using Void with Astro: a typed D1 database in an Astro app on Cloudflare](https://rogerstringer.com/blog/void-astro-typed-d1-database)
-- [Code tabs, steps and accordions as EmDash blocks](https://rogerstringer.com/blog/emdash-code-tabs-steps-accordion-blocks)
-- [Short-link click tracking from a Cloudflare Worker with Get Butters](https://rogerstringer.com/blog/short-link-click-tracking-cloudflare-worker)
-- [Edge caching an EmDash site: route rules, cache tags and purge on publish](https://rogerstringer.com/blog/emdash-edge-caching-route-rules-cache-tags)
-- [Serving Markdown to AI agents from an EmDash site](https://rogerstringer.com/blog/serve-markdown-to-ai-agents-emdash)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
