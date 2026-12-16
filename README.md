@@ -41,6 +41,8 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Putting Cloudflare AI Gateway in Front of My Datastar AI Apps](https://rogerstringer.com/blog/cloudflare-ai-gateway-datastar-ai-apps)
+- [Software factories should have a low output volume](https://rogerstringer.com/bookmarks/software-factories-should-have-a-low-output-volume)
 - [A/B testing my end-of-article call to action with Get Butters](https://rogerstringer.com/blog/ab-test-call-to-action-astro-get-butters)
 - [Turning 90 days of unanswered visitor questions into a content calendar](https://rogerstringer.com/blog/unanswered-questions-content-calendar)
 - [A dead man&#39;s switch for Cloudflare cron jobs with Get Butters alerts](https://rogerstringer.com/blog/cloudflare-cron-dead-mans-switch-get-butters)
@@ -51,8 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [Error tracking for an Astro site with Get Butters, without Sentry](https://rogerstringer.com/blog/astro-error-tracking-get-butters)
 - [Mastering Void: Full-Stack Apps on Cloudflare Workers](https://rogerstringer.com/guides/mastering-void)
 - [Tool Design for Agents: A Field Guide](https://rogerstringer.com/guides/tool-design-for-agents)
-- [Mastering PocketBase](https://rogerstringer.com/guides/mastering-pocketbase)
-- [Using Void with Astro: a typed D1 database in an Astro app on Cloudflare](https://rogerstringer.com/blog/void-astro-typed-d1-database)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
