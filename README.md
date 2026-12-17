@@ -41,18 +41,18 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Summarize a Video, Not Just a Page: Adding GPT-6.3 Astra Video Input to My TLDR Tool](https://rogerstringer.com/blog/summarize-video-gpt-6-3-astra-tldr)
+- [I Switched My AI Features to GPT-6 Luna. Did the Answers Get Better?](https://rogerstringer.com/blog/gpt-6-luna-model-swap-eval)
+- [Caching a URL Summarizer at the Edge with AI Gateway](https://rogerstringer.com/blog/caching-url-summarizer-ai-gateway)
+- [Moving Mocha&#39;s chat history from the Astro session to a per-user Durable Object](https://rogerstringer.com/blog/astro-session-to-durable-object-chat-history)
+- [Bots make 60% of web requests. What do AI agents actually ask my site for?](https://rogerstringer.com/blog/what-ai-agents-ask-my-site-for)
+- [Change AI Models Without a Deploy: AI Gateway Dynamic Routes and Fallback](https://rogerstringer.com/blog/change-ai-models-without-a-deploy)
+- [An AI spend alarm: Get Butters alerts on Cloudflare AI Gateway cost per feature](https://rogerstringer.com/blog/ai-spend-alarm-cloudflare-ai-gateway-get-butters)
+- [Locking Down Public AI Endpoints on Cloudflare Workers](https://rogerstringer.com/blog/lock-down-public-ai-endpoints-cloudflare-workers)
 - [Putting Cloudflare AI Gateway in Front of My Datastar AI Apps](https://rogerstringer.com/blog/cloudflare-ai-gateway-datastar-ai-apps)
 - [Software factories should have a low output volume](https://rogerstringer.com/bookmarks/software-factories-should-have-a-low-output-volume)
 - [A/B testing my end-of-article call to action with Get Butters](https://rogerstringer.com/blog/ab-test-call-to-action-astro-get-butters)
 - [Turning 90 days of unanswered visitor questions into a content calendar](https://rogerstringer.com/blog/unanswered-questions-content-calendar)
-- [A dead man&#39;s switch for Cloudflare cron jobs with Get Butters alerts](https://rogerstringer.com/blog/cloudflare-cron-dead-mans-switch-get-butters)
-- [Deploy notifications from Cloudflare Workers Builds to your phone](https://rogerstringer.com/blog/cloudflare-workers-builds-deploy-notifications)
-- [Your llms.txt is already your chatbot&#39;s index](https://rogerstringer.com/blog/llms-txt-chatbot-index)
-- [Ask your event feed what broke last night: the Butters MCP server in Claude Code](https://rogerstringer.com/blog/butters-mcp-server-claude-code)
-- [Astro site search with AI: keep Pagefind, add an Ask box](https://rogerstringer.com/blog/astro-site-search-ai)
-- [Error tracking for an Astro site with Get Butters, without Sentry](https://rogerstringer.com/blog/astro-error-tracking-get-butters)
-- [Mastering Void: Full-Stack Apps on Cloudflare Workers](https://rogerstringer.com/guides/mastering-void)
-- [Tool Design for Agents: A Field Guide](https://rogerstringer.com/guides/tool-design-for-agents)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
