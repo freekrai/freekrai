@@ -41,6 +41,8 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Unanchored | Keep your AnkerMake M5 printing after the cloud is gone](https://rogerstringer.com/bookmarks/unanchored-keep-your-ankermake-m5-printing-after-the-cloud-is-gone)
+- [2026, in the posts I wrote](https://rogerstringer.com/blog/2026-in-the-posts-i-wrote)
 - [Summarize a Video, Not Just a Page: Adding GPT-6.3 Astra Video Input to My TLDR Tool](https://rogerstringer.com/blog/summarize-video-gpt-6-3-astra-tldr)
 - [I Switched My AI Features to GPT-6 Luna. Did the Answers Get Better?](https://rogerstringer.com/blog/gpt-6-luna-model-swap-eval)
 - [Caching a URL Summarizer at the Edge with AI Gateway](https://rogerstringer.com/blog/caching-url-summarizer-ai-gateway)
@@ -51,8 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [Locking Down Public AI Endpoints on Cloudflare Workers](https://rogerstringer.com/blog/lock-down-public-ai-endpoints-cloudflare-workers)
 - [Putting Cloudflare AI Gateway in Front of My Datastar AI Apps](https://rogerstringer.com/blog/cloudflare-ai-gateway-datastar-ai-apps)
 - [Software factories should have a low output volume](https://rogerstringer.com/bookmarks/software-factories-should-have-a-low-output-volume)
-- [A/B testing my end-of-article call to action with Get Butters](https://rogerstringer.com/blog/ab-test-call-to-action-astro-get-butters)
-- [Turning 90 days of unanswered visitor questions into a content calendar](https://rogerstringer.com/blog/unanswered-questions-content-calendar)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
