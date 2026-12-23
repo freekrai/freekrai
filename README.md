@@ -41,6 +41,7 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Zapier Chatbots is shutting down: how to replace your website Q&amp;A bot](https://rogerstringer.com/blog/replace-zapier-chatbots-website-qa-bot)
 - [Your customers hate MVPs. Make a SLC instead.](https://rogerstringer.com/bookmarks/your-customers-hate-mvps-make-a-slc-instead)
 - [Unanchored | Keep your AnkerMake M5 printing after the cloud is gone](https://rogerstringer.com/bookmarks/unanchored-keep-your-ankermake-m5-printing-after-the-cloud-is-gone)
 - [2026, in the posts I wrote](https://rogerstringer.com/blog/2026-in-the-posts-i-wrote)
@@ -52,7 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [Change AI Models Without a Deploy: AI Gateway Dynamic Routes and Fallback](https://rogerstringer.com/blog/change-ai-models-without-a-deploy)
 - [An AI spend alarm: Get Butters alerts on Cloudflare AI Gateway cost per feature](https://rogerstringer.com/blog/ai-spend-alarm-cloudflare-ai-gateway-get-butters)
 - [Locking Down Public AI Endpoints on Cloudflare Workers](https://rogerstringer.com/blog/lock-down-public-ai-endpoints-cloudflare-workers)
-- [Putting Cloudflare AI Gateway in Front of My Datastar AI Apps](https://rogerstringer.com/blog/cloudflare-ai-gateway-datastar-ai-apps)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
