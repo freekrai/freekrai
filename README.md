@@ -41,6 +41,7 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Moving an Astro site from Wrangler to the cf CLI](https://rogerstringer.com/blog/migrate-astro-wrangler-to-cf-cli)
 - [Building low-level software with only coding agents](https://rogerstringer.com/bookmarks/building-low-level-software-with-only-coding-agents)
 - [Zapier Chatbots is shutting down: how to replace your website Q&amp;A bot](https://rogerstringer.com/blog/replace-zapier-chatbots-website-qa-bot)
 - [Your customers hate MVPs. Make a SLC instead.](https://rogerstringer.com/bookmarks/your-customers-hate-mvps-make-a-slc-instead)
@@ -52,7 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [Moving Mocha&#39;s chat history from the Astro session to a per-user Durable Object](https://rogerstringer.com/blog/astro-session-to-durable-object-chat-history)
 - [Bots make 60% of web requests. What do AI agents actually ask my site for?](https://rogerstringer.com/blog/what-ai-agents-ask-my-site-for)
 - [Change AI Models Without a Deploy: AI Gateway Dynamic Routes and Fallback](https://rogerstringer.com/blog/change-ai-models-without-a-deploy)
-- [An AI spend alarm: Get Butters alerts on Cloudflare AI Gateway cost per feature](https://rogerstringer.com/blog/ai-spend-alarm-cloudflare-ai-gateway-get-butters)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
