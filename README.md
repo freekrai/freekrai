@@ -41,6 +41,7 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [How to let Cursor and Claude Code search your product docs over MCP](https://rogerstringer.com/blog/cursor-claude-code-search-docs-mcp)
 - [Pushover vs. ntfy vs. simple webhooks: picking lightweight alerts for side projects](https://rogerstringer.com/blog/pushover-vs-ntfy-vs-webhooks-side-project-alerts)
 - [Moving an Astro site from Wrangler to the cf CLI](https://rogerstringer.com/blog/migrate-astro-wrangler-to-cf-cli)
 - [Building low-level software with only coding agents](https://rogerstringer.com/bookmarks/building-low-level-software-with-only-coding-agents)
@@ -52,7 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [I Switched My AI Features to GPT-6 Luna. Did the Answers Get Better?](https://rogerstringer.com/blog/gpt-6-luna-model-swap-eval)
 - [Caching a URL Summarizer at the Edge with AI Gateway](https://rogerstringer.com/blog/caching-url-summarizer-ai-gateway)
 - [Moving Mocha&#39;s chat history from the Astro session to a per-user Durable Object](https://rogerstringer.com/blog/astro-session-to-durable-object-chat-history)
-- [Bots make 60% of web requests. What do AI agents actually ask my site for?](https://rogerstringer.com/blog/what-ai-agents-ask-my-site-for)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
