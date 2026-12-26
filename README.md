@@ -41,6 +41,7 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [How to get alerted when a Stripe webhook silently fails](https://rogerstringer.com/blog/alert-when-stripe-webhook-silently-fails)
 - [How to let Cursor and Claude Code search your product docs over MCP](https://rogerstringer.com/blog/cursor-claude-code-search-docs-mcp)
 - [Pushover vs. ntfy vs. simple webhooks: picking lightweight alerts for side projects](https://rogerstringer.com/blog/pushover-vs-ntfy-vs-webhooks-side-project-alerts)
 - [Moving an Astro site from Wrangler to the cf CLI](https://rogerstringer.com/blog/migrate-astro-wrangler-to-cf-cli)
@@ -52,7 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [Summarize a Video, Not Just a Page: Adding GPT-6.3 Astra Video Input to My TLDR Tool](https://rogerstringer.com/blog/summarize-video-gpt-6-3-astra-tldr)
 - [I Switched My AI Features to GPT-6 Luna. Did the Answers Get Better?](https://rogerstringer.com/blog/gpt-6-luna-model-swap-eval)
 - [Caching a URL Summarizer at the Edge with AI Gateway](https://rogerstringer.com/blog/caching-url-summarizer-ai-gateway)
-- [Moving Mocha&#39;s chat history from the Astro session to a per-user Durable Object](https://rogerstringer.com/blog/astro-session-to-durable-object-chat-history)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
