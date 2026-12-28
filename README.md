@@ -41,6 +41,7 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Send a push notification to your phone from any bash script with one curl command](https://rogerstringer.com/blog/push-notification-from-bash-script-curl)
 - [How to add AI answers to an Astro or Starlight docs site without bloating your bundle](https://rogerstringer.com/blog/ai-answers-astro-starlight-docs)
 - [How to get alerted when a Stripe webhook silently fails](https://rogerstringer.com/blog/alert-when-stripe-webhook-silently-fails)
 - [How to let Cursor and Claude Code search your product docs over MCP](https://rogerstringer.com/blog/cursor-claude-code-search-docs-mcp)
@@ -52,7 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [Unanchored | Keep your AnkerMake M5 printing after the cloud is gone](https://rogerstringer.com/bookmarks/unanchored-keep-your-ankermake-m5-printing-after-the-cloud-is-gone)
 - [2026, in the posts I wrote](https://rogerstringer.com/blog/2026-in-the-posts-i-wrote)
 - [Summarize a Video, Not Just a Page: Adding GPT-6.3 Astra Video Input to My TLDR Tool](https://rogerstringer.com/blog/summarize-video-gpt-6-3-astra-tldr)
-- [I Switched My AI Features to GPT-6 Luna. Did the Answers Get Better?](https://rogerstringer.com/blog/gpt-6-luna-model-swap-eval)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
