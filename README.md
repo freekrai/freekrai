@@ -41,6 +41,7 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [How to catch an AI agent or automation that quietly stops running](https://rogerstringer.com/blog/catch-ai-agent-that-stops-running)
 - [&#39;Trained on your data&#39; vs. indexed: how website AI chat actually works](https://rogerstringer.com/blog/trained-vs-indexed-website-ai-chat)
 - [Send a push notification to your phone from any bash script with one curl command](https://rogerstringer.com/blog/push-notification-from-bash-script-curl)
 - [How to add AI answers to an Astro or Starlight docs site without bloating your bundle](https://rogerstringer.com/blog/ai-answers-astro-starlight-docs)
@@ -52,7 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [Zapier Chatbots is shutting down: how to replace your website Q&amp;A bot](https://rogerstringer.com/blog/replace-zapier-chatbots-website-qa-bot)
 - [Your customers hate MVPs. Make a SLC instead.](https://rogerstringer.com/bookmarks/your-customers-hate-mvps-make-a-slc-instead)
 - [Unanchored | Keep your AnkerMake M5 printing after the cloud is gone](https://rogerstringer.com/bookmarks/unanchored-keep-your-ankermake-m5-printing-after-the-cloud-is-gone)
-- [2026, in the posts I wrote](https://rogerstringer.com/blog/2026-in-the-posts-i-wrote)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
