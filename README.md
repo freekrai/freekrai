@@ -41,6 +41,7 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 ### :newspaper: Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [The 5 events I actually want on my phone from a small SaaS &lpar;and what I mute&rpar;](https://rogerstringer.com/blog/five-events-on-my-phone-solo-saas)
 - [Why docs search fails, and how to see what visitors actually couldn&#39;t find](https://rogerstringer.com/blog/why-docs-search-fails)
 - [How to catch an AI agent or automation that quietly stops running](https://rogerstringer.com/blog/catch-ai-agent-that-stops-running)
 - [&#39;Trained on your data&#39; vs. indexed: how website AI chat actually works](https://rogerstringer.com/blog/trained-vs-indexed-website-ai-chat)
@@ -52,7 +53,6 @@ When I'm not at the computer or a coffee shop, I'm with my family or camping and
 - [Moving an Astro site from Wrangler to the cf CLI](https://rogerstringer.com/blog/migrate-astro-wrangler-to-cf-cli)
 - [Building low-level software with only coding agents](https://rogerstringer.com/bookmarks/building-low-level-software-with-only-coding-agents)
 - [Zapier Chatbots is shutting down: how to replace your website Q&amp;A bot](https://rogerstringer.com/blog/replace-zapier-chatbots-website-qa-bot)
-- [Your customers hate MVPs. Make a SLC instead.](https://rogerstringer.com/bookmarks/your-customers-hate-mvps-make-a-slc-instead)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
